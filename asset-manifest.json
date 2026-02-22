@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/resume-chatbot-frontend/static/css/main.54e8f861.css",
+    "main.js": "/resume-chatbot-frontend/static/js/main.c0d28dc7.js",
+    "static/js/453.15a626a8.chunk.js": "/resume-chatbot-frontend/static/js/453.15a626a8.chunk.js",
+    "index.html": "/resume-chatbot-frontend/index.html",
+    "main.54e8f861.css.map": "/resume-chatbot-frontend/static/css/main.54e8f861.css.map",
+    "main.c0d28dc7.js.map": "/resume-chatbot-frontend/static/js/main.c0d28dc7.js.map",
+    "453.15a626a8.chunk.js.map": "/resume-chatbot-frontend/static/js/453.15a626a8.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.54e8f861.css",
+    "static/js/main.c0d28dc7.js"
+  ]
+}
